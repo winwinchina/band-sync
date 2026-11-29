@@ -1,0 +1,18 @@
+# 编译产物与本地配置不进版本库
+output/*.apk
+*.apk
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+
+# 服务端生产数据/日志/二进制不进版本库（含真实健康数据，L2 出境红线）
+server/data/
+server/logs/
+server/*.exe
+server/config.json
+
+# Dell 蓝牙探测脚本（废弃路线的临时产物，不进版本库）
+pc_probe/
