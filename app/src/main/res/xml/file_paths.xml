@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 共享 App 外部私有目录，用于把采集到的 JSON 分享给微信/文件管理器 -->
+    <external-path name="external_files" path="." />
+    <files-path name="internal_files" path="." />
+</paths>
