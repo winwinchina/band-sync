@@ -10,12 +10,17 @@ android {
         applicationId 'com.example.bandsync'
         minSdk 21
         targetSdk 34
-        versionCode 1
-        versionName '0.1'
+        versionCode 5
+        versionName '0.5'
     }
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8
         targetCompatibility JavaVersion.VERSION_1_8
     }
+}
+
+dependencies {
+    // FileProvider：把采集到的 JSON 分享到微信/文件管理器（阶段0对表用）
+    implementation 'androidx.core:core:1.12.0'
 }
