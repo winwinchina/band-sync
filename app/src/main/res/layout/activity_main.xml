@@ -8,7 +8,7 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="BandSync · Z06 一键同步（诊断版 v0.3）"
+        android:text="BandSync · Z06 全缓存采集 v0.5"
         android:textSize="16sp"
         android:textStyle="bold"
         android:paddingBottom="8dp" />
@@ -40,6 +40,27 @@
     </LinearLayout>
 
     <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="上传（走 ZeroTier 内网）"
+        android:textSize="12sp"
+        android:textColor="#666666"
+        android:paddingTop="10dp" />
+    <EditText
+        android:id="@+id/edtServer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="http://192.168.195.133:9443"
+        android:hint="服务端地址"
+        android:inputType="textUri"
+        android:textSize="13sp" />
+    <Button
+        android:id="@+id/btnUpload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3 上传最近一次同步" />
+
+    <TextView
         android:id="@+id/txtDevices"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -62,9 +83,15 @@
     </ScrollView>
 
     <Button
+        android:id="@+id/btnShare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4 分享采集 JSON（对表/上传用）" />
+
+    <Button
         android:id="@+id/btnCopy"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="复制日志/CSV 路径" />
+        android:text="查看 JSON/CSV 路径" />
 
 </LinearLayout>
