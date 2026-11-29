@@ -49,7 +49,8 @@
 3. 等 2–5 分钟跑完（变绿），页面底部 `Artifacts` 里下载 `bandsync-debug-apk`，解压得到 `app-debug.apk`。
 4. 把 APK 传到安卓手机安装（debug 版自带签名，直接能装）。
 
-⚠️ 三个已修好的坑（别再改回去）：
+⚠️ 已修好的坑（别再改回去）：
+- `gradle.properties` **必须** `android.useAndroidX=true` —— v0.5 引入 `androidx.core:core`（FileProvider）后，不开会在 `checkDebugAarMetadata` 直接 fail（含原生 Activity 也要开，FileProvider 是 ContentProvider 不冲突）。
 - `build.gradle` 里**不能有** `allprojects { repositories }` —— 与 `settings.gradle` 的 `FAIL_ON_PROJECT_REPOS` 冲突，会构建失败。仓库统一在 settings.gradle 声明。
 - 本工程**缺 `gradle-wrapper.jar`**，所以 workflow 里删掉 wrapper 目录、改用 `setup-gradle` 云端装 Gradle 8.2 + `gradle assembleDebug`，**不跑 `./gradlew`**。
 - AGP 8.1.4 需 **JDK 17**（不是 8），workflow 已配 `setup-java@v4` + temurin 17。
